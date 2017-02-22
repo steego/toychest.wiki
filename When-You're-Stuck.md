@@ -1,7 +1,7 @@
 # A Programmer's Deck of Cards for When You're Stuck
 
 In 1975, Brian Eno and Peter Schmidt began selling a deck of printed cards called *Oblique Strategies* to help musicians and artists break
-creative blocks.  Each card offers a challenging constraint or idea to that encourages lateral thinking.
+creative blocks.  Each card offers a challenging constraint or idea to that encourages lateral thinking.  This list is loosely based on that idea.
 
 [An online example can be found here](http://www.oblicard.com/)
 
