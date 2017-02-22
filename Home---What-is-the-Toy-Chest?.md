@@ -1,7 +1,3 @@
-# Toy Making - Filling up the Toy Chest
-
-------------------------------------------------------
-
 ## What's the big idea?
 
 The goal is for us to make something small and fun.  Ideally, your project should be at least one of these things:
