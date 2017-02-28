@@ -1,3 +1,5 @@
+![The Toy Chest](https://raw.githubusercontent.com/steego/toychest/master/presentations/toy-making/mutant-toys.jpg)
+
 ## What's the big idea?
 
 The goal is for us to make something small and fun.  Ideally, your project should be at least one of these things:
