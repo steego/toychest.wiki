@@ -47,7 +47,7 @@ I want to encourage you to be really creative and try something.  Anything.
 
 ## Don't want to make something?
 
-* We'll have planty of things to play with - Give us your feedback
+* We'll have things to play with - Give us your feedback
 * Play with something and tell someone what you like and don't like.
 
 ## Stuck?
