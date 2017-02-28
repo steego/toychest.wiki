@@ -14,7 +14,7 @@ The goal is for us to make something small and fun.  Ideally, your project shoul
 * [Half-conceived](https://github.com/steego/toychest/blob/master/presentations/toy-making/bkidea.jpg?raw=true)
 * [Feasible](https://github.com/steego/toychest/blob/master/presentations/toy-making/bktechnology.jpg?raw=true)
 * [A work-in-progress](https://github.com/steego/toychest/blob/master/presentations/toy-making/wyp_deepermeanings.jpg?raw=true)
-* [Broken](https://github.com/steego/toychest/blob/master/presentations/toy-making/bkbridge.jpg?raw=true)
+* [Broken](https://github.com/steego/toychest/blob/master/presentations/toy-making/bkbridge.gif?raw=true)
 * [Just a mental model or a picture](https://github.com/steego/toychest/blob/master/presentations/toy-making/bknothing.jpg?raw=true)
 
 ## Agenda
