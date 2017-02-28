@@ -4,16 +4,18 @@
 
 The goal is for us to make something small and fun.  Ideally, your project should be at least one of these things:
 
-* Easy to share
-* Unprofessional
-* Non-rigorous
-* Not particularly impressive
-* Whimsicle 
-* Violates code standards
-* Half-conceived
-* A work-in-progress
-* Broken
-* Just a model or a picture
+* [Easy to share](https://github.com/steego/toychest/blob/master/presentations/toy-making/bksalesman.gif?raw=true)
+* [Unprofessional](https://github.com/steego/toychest/blob/master/presentations/toy-making/hudsucker-proxy.jpg?raw=true)
+* [Simple](https://github.com/steego/toychest/blob/master/presentations/toy-making/bkeyepoker.gif?raw=true)
+* [Non-rigorous](https://github.com/steego/toychest/blob/master/presentations/toy-making/neabtyh_bugs.jpg?raw=true)
+* [Not particularly impressive](https://github.com/steego/toychest/blob/master/presentations/toy-making/neabtyh_alice.jpg?raw=true)
+* [Whimsicle](https://github.com/steego/toychest/blob/master/presentations/toy-making/wyp_fidik.jpg?raw=true)
+* [Violates code standards](https://github.com/steego/toychest/blob/master/presentations/toy-making/bkpictureframe.jpg?raw=true)
+* [Half-conceived](https://github.com/steego/toychest/blob/master/presentations/toy-making/bkidea.jpg?raw=true)
+* [Feasible](https://github.com/steego/toychest/blob/master/presentations/toy-making/bktechnology.jpg?raw=true)
+* [A work-in-progress](https://github.com/steego/toychest/blob/master/presentations/toy-making/wyp_deepermeanings.jpg?raw=true)
+* [Broken](https://github.com/steego/toychest/blob/master/presentations/toy-making/bkbridge.jpg?raw=true)
+* [Just a mental model or a picture](https://github.com/steego/toychest/blob/master/presentations/toy-making/bknothing.jpg?raw=true)
 
 ## Agenda
 
